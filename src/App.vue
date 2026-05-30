@@ -1,11 +1,16 @@
 <script setup lang="ts">
 import { useLenis } from '@/composables/useLenis'
+import AppNav from '@/components/layout/AppNav.vue'
+import SiteFooter from '@/components/layout/SiteFooter.vue'
+import PageTransition from '@/components/layout/PageTransition.vue'
+
 useLenis()
 </script>
 
 <template>
-  <div style="height: 300vh; padding: 4rem">
-    <h1 style="font-size: var(--fs-hero)">滚动测试</h1>
-    <p style="margin-top: 250vh">底部</p>
-  </div>
+  <AppNav />
+  <main>
+    <PageTransition />
+  </main>
+  <SiteFooter />
 </template>
