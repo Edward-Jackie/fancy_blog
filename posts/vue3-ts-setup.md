@@ -2,7 +2,7 @@
 title: 我的 Vue3 + TypeScript 工程约定
 date: 2026-05-10
 excerpt: 把动画逻辑收敛进 composables，让视图只声明意图。
-cover: /images/post-vue.jpg
+cover: /images/post-vue.svg
 ---
 
 ## 关注点分离

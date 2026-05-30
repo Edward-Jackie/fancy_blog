@@ -2,7 +2,7 @@
 title: 深入 anime.js v4 的滚动驱动动画
 date: 2026-05-20
 excerpt: v4 的 onScroll 把动画进度绑定到滚动位置，让"滚动即叙事"成为可能。
-cover: /images/post-anime.jpg
+cover: /images/post-anime.svg
 ---
 
 ## 从触发到绑定

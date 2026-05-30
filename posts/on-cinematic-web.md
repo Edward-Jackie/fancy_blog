@@ -2,7 +2,7 @@
 title: 关于电影感网页
 date: 2026-04-28
 excerpt: 节奏，是业余与专业的分水岭。
-cover: /images/post-cinematic.jpg
+cover: /images/post-cinematic.svg
 ---
 
 ## 节奏即一切
