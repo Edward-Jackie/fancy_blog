@@ -1,0 +1,34 @@
+:root {
+  /* 深色色板 */
+  --bg-0: #07080a;        /* 最深背景 */
+  --bg-1: #0d0f13;        /* 卡片/分区背景 */
+  --bg-2: #161a21;        /* 抬升表面 */
+  --fg-0: #f4f5f7;        /* 主文字 */
+  --fg-1: #9aa1ad;        /* 次要文字 */
+  --fg-2: #5b626e;        /* 弱化文字 */
+  --accent: #e8c07d;      /* 暖金强调色，电影感 */
+  --line: rgba(255, 255, 255, 0.08);
+
+  /* 字体 */
+  --font-display: 'Georgia', 'Songti SC', serif;     /* 大标题，戏剧感 */
+  --font-body: system-ui, -apple-system, 'PingFang SC', sans-serif;
+  --font-mono: 'SF Mono', ui-monospace, monospace;
+
+  /* 字号（流体） */
+  --fs-hero: clamp(3rem, 10vw, 8rem);
+  --fs-h1: clamp(2rem, 5vw, 3.5rem);
+  --fs-h2: clamp(1.4rem, 3vw, 2rem);
+  --fs-body: clamp(1rem, 1.4vw, 1.125rem);
+  --fs-small: 0.875rem;
+
+  /* 间距 */
+  --sp-1: 0.5rem;  --sp-2: 1rem;  --sp-3: 2rem;
+  --sp-4: 4rem;    --sp-5: 8rem;  --sp-6: 12rem;
+
+  /* 动画节奏（全站统一，保证高级感） */
+  --dur-fast: 0.4s;
+  --dur-base: 0.7s;
+  --dur-slow: 1.1s;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);     /* outExpo 近似，用于 CSS 过渡 */
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+}
