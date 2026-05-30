@@ -8,20 +8,22 @@ const latest = getPosts().slice(0, 3)
 </script>
 
 <template>
-  <HeroIntro />
+  <div class="home">
+    <HeroIntro />
 
-  <section class="latest">
-    <RevealText text="最新文章" tag="h2" />
-    <ul class="list" v-reveal="{ stagger: 90 }">
-      <li v-for="post in latest" :key="post.slug">
-        <RouterLink :to="`/blog/${post.slug}`" class="row">
-          <span class="date">{{ post.date }}</span>
-          <span class="t">{{ post.title }}</span>
-          <span class="arrow">→</span>
-        </RouterLink>
-      </li>
-    </ul>
-  </section>
+    <section class="latest">
+      <RevealText text="最新文章" tag="h2" />
+      <ul class="list" v-reveal="{ stagger: 90 }">
+        <li v-for="post in latest" :key="post.slug">
+          <RouterLink :to="`/blog/${post.slug}`" class="row">
+            <span class="date">{{ post.date }}</span>
+            <span class="t">{{ post.title }}</span>
+            <span class="arrow">→</span>
+          </RouterLink>
+        </li>
+      </ul>
+    </section>
+  </div>
 </template>
 
 <style scoped>
